@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Grade 7 Diamond STE — All Souls’ Day</title>
+  <style>
+    :root{
+      --accent:#5fd6db;
+      --text:#0b3a3c;
+      --muted:#555;
+      --maxw:1100px;
+      --logo-height:64px;
+    }
+    body{
+      font-family:"Segoe UI", Roboto, Arial, sans-serif;
+      color:var(--text);
+      margin:0;
+      background:#f8fcfd;
+      line-height:1.45;
+    }
+    header{
+      background:linear-gradient(90deg, var(--accent), #9feff3);
+      padding:18px 24px;
+      display:flex;
+      align-items:center;
+      gap:16px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.06);
+    }
+    header .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+    header img.logo{
+      height:var(--logo-height);
+      border-radius:8px;
+      box-shadow:0 2px 6px rgba(0,0,0,0.12);
+    }
+    header h1{ margin:0; font-size:18px; letter-spacing:0.2px; color:white;}
+    main{ max-width:var(--maxw); margin:28px auto; padding:0 20px;}
+    .hero{
+      background:white;
+      border-radius:12px;
+      padding:22px;
+      box-shadow:0 6px 24px rgba(16,40,40,0.04);
+      margin-bottom:18px;
+    }
+    .two-col{ display:grid; grid-template-columns:1fr 320px; gap:18px; align-items:start;}
+    .card{ background:white; border-radius:10px; padding:16px; box-shadow:0 4px 18px rgba(6,20,20,0.04);}
+    h2{ margin:0 0 10px 0; font-size:18px;}
+    p.lead{ margin:0 0 12px 0; color:var(--muted); }
+    ul{ margin:8px 0 12px 20px; color:var(--muted); }
+    footer{ text-align:center; color:var(--muted); padding:22px 12px; font-size:13px;}
+    /* watermark */
+    .watermark {
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      opacity:0.12;
+      width:220px;
+      height:220px;
+      background-image:url('GRADE 7-DIAMOND.jpeg');
+      background-size:contain;
+      background-repeat:no-repeat;
+      background-position:center;
+      pointer-events:none;
+      filter:grayscale(1) saturate(0);
+    }
+    @media (max-width:880px){
+      .two-col{ grid-template-columns:1fr;}
+      header{ padding:12px;}
+    }
+    .source{ font-size:12px; color:#666; margin-top:12px;}
+    .news-item{ margin-bottom:12px;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="GRADE 7-DIAMOND.jpeg" alt="Grade 7 Diamond STE logo" class="logo">
+      <div>
+        <h1>Grade 7 Diamond — Science, Technology & Engineering (STE)</h1>
+        <div style="font-size:12px; color:white; opacity:0.95;">Student resource: All Souls’ Day — traditions & observance</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero card">
+      <h2>All Souls’ Day — Quick Overview</h2>
+      <p class="lead">
+        All Souls’ Day is observed on 2 November, a day for prayer and remembrance of the faithful departed in many Christian traditions. :contentReference[oaicite:2]{index=2}
+      </p>
+      <div style="display:flex; gap:12px; margin-top:8px;">
+        <div style="padding:6px 10px; border-radius:20px; background:rgba(11,58,60,0.06); font-weight:600; font-size:12px;">Date: 2 Nov</div>
+        <div style="padding:6px 10px; border-radius:20px; background:rgba(11,58,60,0.06); font-weight:600; font-size:12px;">Type: Christian observance</div>
+        <div style="padding:6px 10px; border-radius:20px; background:rgba(11,58,60,0.06); font-weight:600; font-size:12px;">Observed: Catholic, Anglican, Lutheran…</div>
+      </div>
+    </section>
+
+    <div class="two-col">
+      <div>
+        <section class="card">
+          <h2>Origins & Meaning</h2>
+          <p>
+            In the Roman Catholic tradition, All Souls’ Day is dedicated to the memory of the faithful departed, especially souls in purgatory. :contentReference[oaicite:3]{index=3}
+          </p>
+          <h2 style="margin-top:16px;">Common Traditions</h2>
+          <ul>
+            <li>Visiting and cleaning graves, offering flowers and lighting candles.</li>
+            <li>Holding Masses or prayer services for the dead.</li>
+            <li>In some cultures, families gather at cemeteries, share a meal, and remember loved ones. :contentReference[oaicite:4]{index=4}</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:14px;">
+          <h2>Philippines – “Undas” (1–2 Nov)</h2>
+          <p>
+            In the Philippines, this observance is known as “Undas,” where families travel to cemeteries, clean graves, light candles and spend time remembering loved ones. :contentReference[oaicite:5]{index=5}
+          </p>
+          <div style="margin-top:10px;">
+            <strong>Practical tips for students/families:</strong>
+            <ul>
+              <li>Plan visits early to avoid heavy traffic and crowding.</li>
+              <li>Bring candles, flowers, water, and perhaps a mat if staying by the grave for a while.</li>
+              <li>Respect cemetery rules and local safety guidelines.</li>
+            </ul>
+          </div>
+        </section>
+
+      </div>
+
+      <aside>
+        <div class="card">
+          <h2>Quick Facts</h2>
+          <p class="lead">For class reference or student hand‐out.</p>
+          <ul>
+            <li><strong>When:</strong> Annual, 2 November</li>
+            <li><strong>Other name:</strong> Feast of All Souls</li>
+            <li><strong>Main actions:</strong> Prayers, mass, grave visits, lighting candles</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:12px;">
+          <h2>Classroom Resource</h2>
+          <p>
+            Use this page for student activities: compare the Philippines practice with another country’s observance, gather photos for your report, and note how science/technology/engineering (STE) might relate (e.g., how cemetery lighting systems work, or how traffic management is handled during large gatherings).
+          </p>
+        </div>
+
+        <div class="card" style="margin-top:12px;">
+          <h2>Sources</h2>
+          <div style="font-size:13px; color:var(--muted);">
+            • Britannica – All Souls’ Day description. :contentReference[oaicite:6]{index=6}<br>
+            • FlowerPatchDelivery – Traditions around the world. :contentReference[oaicite:7]{index=7}<br>
+            • ZHostel – Philippine traditions. :contentReference[oaicite:8]{index=8}
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="card" style="margin-top:18px;">
+      <div>Grade 7 Diamond — Science, Technology & Engineering (STE) • Student Resource</div>
+      <div style="font-size:12px; color:var(--muted); margin-top:6px;">
+        Page compiled for classroom use. Adapt as needed.
+      </div>
+    </footer>
+  </main>
+
+  <div class="watermark" aria-hidden="true"></div>
+</body>
+</html>
